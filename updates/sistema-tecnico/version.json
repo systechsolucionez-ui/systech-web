@@ -1,10 +1,10 @@
 {
-  "version": "1.7.4",
-  "notas": "Los presupuestos y notas de credito de Caja quedan siempre en la sucursal del usuario. Se corrigen solos los que quedaron en otra sucursal.",
-  "fecha": "2026-11-24",
+  "version": "1.7.5",
+  "notas": "Certificado de garantia con membrete",
+  "fecha": "2026-11-28",
   "critica": false,
   "zip_url": "https://raw.githubusercontent.com/systechsolucionez-ui/systech-web/main/updates/sistema-tecnico/actualizacion.zip",
-  "sha256": "cecd5eb5e619e6d37c0c214b7c8e86f6afcc88c3a54dd6064af5dd3e1f12cab3",
-  "firma": "r23BoOX8C4MQNEQHSCptJYgjpzEaxJ5E3zpOCRkitDHzN0GsEHh_FJtks17qJfD9jxnl-hL8zaEx3ffZKYDDCA",
-  "firma2": "5kYbpd9vF65oBqt30ir8OyurQ5AUZGUxk3v7xNRkblLoqF5MwULmk0jEQlbFRrmQ1I7t5pz7Z12zRlTaRK4QCQ"
+  "sha256": "4e97605cd448402652ad5a27cbae2ba08bf9b048be3992f2dbd89f8f18bd7938",
+  "firma": "AQOAekwSCQZMqKceM74_RP2vD0inLSKNdmOV-V3UfzuFyB8tC5ebdh2QnSfsc2HV29-9ohDWZjCxQCBkIFccBg",
+  "firma2": "SPCO8MMJMierKB5lr_QISzObYZqPtDs1Gt6-G0FRX0lSfMDN-qxCpToFbkA-OYn6fzbX2fqUQzNm58MNYHWVDA"
 }
