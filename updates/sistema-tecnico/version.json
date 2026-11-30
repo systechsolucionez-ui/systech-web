@@ -1,10 +1,10 @@
 {
-  "version": "1.7.5",
-  "notas": "Certificado de garantia con membrete",
-  "fecha": "2026-11-28",
+  "version": "1.7.8",
+  "notas": "Eliminar ordenes, avisos automaticos y venta online",
+  "fecha": "2026-11-30",
   "critica": false,
   "zip_url": "https://raw.githubusercontent.com/systechsolucionez-ui/systech-web/main/updates/sistema-tecnico/actualizacion.zip",
-  "sha256": "4e97605cd448402652ad5a27cbae2ba08bf9b048be3992f2dbd89f8f18bd7938",
-  "firma": "AQOAekwSCQZMqKceM74_RP2vD0inLSKNdmOV-V3UfzuFyB8tC5ebdh2QnSfsc2HV29-9ohDWZjCxQCBkIFccBg",
-  "firma2": "SPCO8MMJMierKB5lr_QISzObYZqPtDs1Gt6-G0FRX0lSfMDN-qxCpToFbkA-OYn6fzbX2fqUQzNm58MNYHWVDA"
+  "sha256": "25380b456d6cbecedc3c5d5ed04d7c17769b6c2e533e2d9e885610a60fb8d424",
+  "firma": "y1_Kzq-djxRZNeTUVQleHh8VjkYXCy9l5oqajyo1Uk4VJ48GwJeYVqW7IbTtuMMZmVKCgt_1PYjdOry7IHAHDQ",
+  "firma2": "B6wYhMEub_mHAtFwjeS8Uh_WPxowKkzdK_lQGnB8IrPuiL6_JgMoiPWAkeFJ8jMLmdiy8P6ZQfhmWz4-1wwbBw"
 }
