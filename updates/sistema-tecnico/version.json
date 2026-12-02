@@ -1,10 +1,10 @@
 {
-  "version": "1.7.10",
-  "notas": "Imprimir solo el formato elegido, formato de la impresora y ayuda del correo",
-  "fecha": "2026-11-30",
+  "version": "1.7.11",
+  "notas": "Permiso para modificar ordenes y activacion automatica",
+  "fecha": "2026-12-02",
   "critica": false,
   "zip_url": "https://raw.githubusercontent.com/systechsolucionez-ui/systech-web/main/updates/sistema-tecnico/actualizacion.zip",
-  "sha256": "d832fb26aa22b204b43d3760be5e01dad6a476f86d6db432c0dcfdf96d7eb4b9",
-  "firma": "aYSXGOHvPee2MjrJg8gKWIohVB3kcdjBEqqpmxTiiCBNoKy7lMbCDfJlayMOSyY0Q_pPCN4tDBCy9DGW2zImCg",
-  "firma2": "Dz3SrssIeuU73zByiqYNmVWBFM5VoVbjV3eLR4LNTbz9Uj5vA__OBdyvEuBYZWXVHmxlknTBq1dVflnXjS19Cg"
+  "sha256": "b1e34ad37075e924c03233b6794415fd51102575664fc0371d9ba3644189cbdb",
+  "firma": "Mrtl2tePQFi7lb8yY3rVJeeBTvH0dan8wwFiq4AT-gQ7CG7jiRzsJ54dqQj_9pnXr4xHprVSTUFR8rtd2m29DA",
+  "firma2": "L6acqYrHGKh7UKnda944g4sXaUK2kX8xFzg71owjxNUvIuohiNKA7JCKEWIEZq968Htoqep7bUi5Q8sXOpuPDg"
 }
