@@ -1,10 +1,10 @@
 {
-  "version": "1.7.13",
+  "version": "1.7.14",
   "notas": "Seguridad de licencias",
   "fecha": "2026-12-02",
   "critica": true,
   "zip_url": "https://raw.githubusercontent.com/systechsolucionez-ui/systech-web/main/updates/sistema-tecnico/actualizacion.zip",
-  "sha256": "0b4ea34f2cdb82b8c2bace199dc2322d9c6e4be57cd2bd15b9b78ad8157f6c8b",
-  "firma": "gbaVLpCjm6zL3pHwfE0ip0kDijh0wQnZu6oYsspeg_KsDuUYbJKmH975w2pzIK4dCW9RiAwEMcpaL6_vv5DTBA",
-  "firma2": "qeKl8PpUjz9xwzb7wLKIRIwplNhptK467WtlxYITRai_IFcCQo58fp8ruSjHE2lZtBOFzldSD70G62-DUbsOBA"
+  "sha256": "887aabcac776f87cb87f661e33008b792baa967251c6df8c5308e754e3dda4f1",
+  "firma": "untXNDqkoji_0mC_Ps6ryM5hMqpA3BHPuNs-0FRXP24DmLoFzPrFeeKYwYFWtesf5TkTNH6vyPKN2TZ3ETeGAw",
+  "firma2": "dhnvZVGXYpi1-i-8ZKB23WiruCpr5iCYjPfBTl4vqzO726P0uLj7DQcXE2wC9MMkfZ0_8nHZZawHdQFpeHHHCw"
 }
