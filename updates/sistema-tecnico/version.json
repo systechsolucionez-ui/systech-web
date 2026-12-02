@@ -1,10 +1,10 @@
 {
-  "version": "1.7.11",
-  "notas": "Permiso para modificar ordenes y activacion automatica",
+  "version": "1.7.12",
+  "notas": "Ayuda al dia y seguridad de licencias",
   "fecha": "2026-12-02",
-  "critica": false,
+  "critica": true,
   "zip_url": "https://raw.githubusercontent.com/systechsolucionez-ui/systech-web/main/updates/sistema-tecnico/actualizacion.zip",
-  "sha256": "b1e34ad37075e924c03233b6794415fd51102575664fc0371d9ba3644189cbdb",
-  "firma": "Mrtl2tePQFi7lb8yY3rVJeeBTvH0dan8wwFiq4AT-gQ7CG7jiRzsJ54dqQj_9pnXr4xHprVSTUFR8rtd2m29DA",
-  "firma2": "L6acqYrHGKh7UKnda944g4sXaUK2kX8xFzg71owjxNUvIuohiNKA7JCKEWIEZq968Htoqep7bUi5Q8sXOpuPDg"
+  "sha256": "f0d8f60eae6d2498a446fc181dc0543e3b8aa0959b0166bb6d87af823b3dd2a0",
+  "firma": "TG1e-9s2KbUMR_cLoPxLHvUJX1IfJiL0fZcKn13yPEWGD9wes8OM_L-r5U5dn9OIW3yyK3_szq6vCC7J-Ni-BQ",
+  "firma2": "WhtVvi_eCnOtH_RRPz1zzMlrVCI_b6JxMwjks5Ve1ZcEEaHiUxmjInBMiFp9dSj0klqgTvZHdMYDdn2IQq7sAg"
 }
