@@ -1,10 +1,10 @@
 {
-  "version": "1.7.12",
-  "notas": "Ayuda al dia y seguridad de licencias",
+  "version": "1.7.13",
+  "notas": "Seguridad de licencias",
   "fecha": "2026-12-02",
   "critica": true,
   "zip_url": "https://raw.githubusercontent.com/systechsolucionez-ui/systech-web/main/updates/sistema-tecnico/actualizacion.zip",
-  "sha256": "f0d8f60eae6d2498a446fc181dc0543e3b8aa0959b0166bb6d87af823b3dd2a0",
-  "firma": "TG1e-9s2KbUMR_cLoPxLHvUJX1IfJiL0fZcKn13yPEWGD9wes8OM_L-r5U5dn9OIW3yyK3_szq6vCC7J-Ni-BQ",
-  "firma2": "WhtVvi_eCnOtH_RRPz1zzMlrVCI_b6JxMwjks5Ve1ZcEEaHiUxmjInBMiFp9dSj0klqgTvZHdMYDdn2IQq7sAg"
+  "sha256": "0b4ea34f2cdb82b8c2bace199dc2322d9c6e4be57cd2bd15b9b78ad8157f6c8b",
+  "firma": "gbaVLpCjm6zL3pHwfE0ip0kDijh0wQnZu6oYsspeg_KsDuUYbJKmH975w2pzIK4dCW9RiAwEMcpaL6_vv5DTBA",
+  "firma2": "qeKl8PpUjz9xwzb7wLKIRIwplNhptK467WtlxYITRai_IFcCQo58fp8ruSjHE2lZtBOFzldSD70G62-DUbsOBA"
 }
