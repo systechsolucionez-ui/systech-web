@@ -1,10 +1,10 @@
 {
-  "version": "1.7.16",
-  "notas": "Cajas y equipos autorizados, prueba de 15 dias, traer ordenes de otra instalacion, visor de esquematicos y medidas en la orden",
+  "version": "1.7.18",
+  "notas": "Planos libres sin creditos, board view interactivo (.brd), soltar archivos y comprimidos para cargar esquemas, arreglo de Accesos rapidos",
   "fecha": "2026-12-05",
   "critica": false,
   "zip_url": "https://raw.githubusercontent.com/systechsolucionez-ui/systech-web/main/updates/sistema-tecnico/actualizacion.zip",
-  "sha256": "7b26885b3017b80b376fddca3ddb4c031aa2a3cf4fcb89fec125b223428e9f48",
-  "firma": "EPB0h0iIkYSu8IoBdLOboVT-e7Dl8LzjlWEkdcjIqb8mzV9HlZYkTsTAem5ubyDm_95xIftVld3gqAz2zV5FBQ",
-  "firma2": "vC7snhChPa53tZose_RBHgy7EOy6M4r3jrypTFl5cf3AS0vlabFLf8Fe7gnggcqUIxN53ZptHnQqGlDFwKgbDA"
+  "sha256": "d2b630accf7a346bd5a20faf537c47c8114115dc4c98cb5038a0fc7c1f3b0add",
+  "firma": "wP_KR6vznFoizKmf552uc4Q8jKPbQquzr4cgVZ9lptUnPpJ_UIeUHNSSp07cs60mmpZpkHy8GJ3N0oU82vgSAA",
+  "firma2": "pD4mEVX9mCrcWzoVaT4aHdjiUO3jakv1Hv2vbcMtXGSofTiMtzypAJkcxyycjVL3mImlrRYOGNoabtuP5RBAAA"
 }
