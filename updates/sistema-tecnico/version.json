@@ -1,10 +1,10 @@
 {
-  "version": "1.7.14",
-  "notas": "Seguridad de licencias",
-  "fecha": "2026-12-02",
-  "critica": true,
+  "version": "1.7.16",
+  "notas": "Cajas y equipos autorizados, prueba de 15 dias, traer ordenes de otra instalacion, visor de esquematicos y medidas en la orden",
+  "fecha": "2026-12-05",
+  "critica": false,
   "zip_url": "https://raw.githubusercontent.com/systechsolucionez-ui/systech-web/main/updates/sistema-tecnico/actualizacion.zip",
-  "sha256": "887aabcac776f87cb87f661e33008b792baa967251c6df8c5308e754e3dda4f1",
-  "firma": "untXNDqkoji_0mC_Ps6ryM5hMqpA3BHPuNs-0FRXP24DmLoFzPrFeeKYwYFWtesf5TkTNH6vyPKN2TZ3ETeGAw",
-  "firma2": "dhnvZVGXYpi1-i-8ZKB23WiruCpr5iCYjPfBTl4vqzO726P0uLj7DQcXE2wC9MMkfZ0_8nHZZawHdQFpeHHHCw"
+  "sha256": "7b26885b3017b80b376fddca3ddb4c031aa2a3cf4fcb89fec125b223428e9f48",
+  "firma": "EPB0h0iIkYSu8IoBdLOboVT-e7Dl8LzjlWEkdcjIqb8mzV9HlZYkTsTAem5ubyDm_95xIftVld3gqAz2zV5FBQ",
+  "firma2": "vC7snhChPa53tZose_RBHgy7EOy6M4r3jrypTFl5cf3AS0vlabFLf8Fe7gnggcqUIxN53ZptHnQqGlDFwKgbDA"
 }
