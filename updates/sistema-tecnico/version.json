@@ -1,10 +1,10 @@
 {
-  "version": "1.7.18",
-  "notas": "Planos libres sin creditos, board view interactivo (.brd), soltar archivos y comprimidos para cargar esquemas, arreglo de Accesos rapidos",
+  "version": "1.7.19",
+  "notas": "Puntero del board view: flecha, manito y cartel con componente, pin y linea",
   "fecha": "2026-12-05",
   "critica": false,
   "zip_url": "https://raw.githubusercontent.com/systechsolucionez-ui/systech-web/main/updates/sistema-tecnico/actualizacion.zip",
-  "sha256": "d2b630accf7a346bd5a20faf537c47c8114115dc4c98cb5038a0fc7c1f3b0add",
-  "firma": "wP_KR6vznFoizKmf552uc4Q8jKPbQquzr4cgVZ9lptUnPpJ_UIeUHNSSp07cs60mmpZpkHy8GJ3N0oU82vgSAA",
-  "firma2": "pD4mEVX9mCrcWzoVaT4aHdjiUO3jakv1Hv2vbcMtXGSofTiMtzypAJkcxyycjVL3mImlrRYOGNoabtuP5RBAAA"
+  "sha256": "c23cfb06ee0189fa399e3063e4d6ef4bf8c9920fad92b2a1ec706ee17c607cf6",
+  "firma": "oxMfyuahN-3MGpP9_r9WS-heqkBt3ei-Eo5S1khNO1WcXcRm8EURo_NNxqFGEk2P95QMH2OubSZuuiBQxLseAA",
+  "firma2": "Hm_GvprOXxRJDqlbb6dD_znWGyZd3g6WjlSqXaT68zjMaHeaXYY1gun_5FHJDXI3EbbxWwJSk18FMdz69a1LAg"
 }
