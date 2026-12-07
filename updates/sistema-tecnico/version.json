@@ -1,10 +1,10 @@
 {
-  "version": "1.7.20",
-  "notas": "Placa demo para practicar con el board view y opcion de sumar computadoras extra",
+  "version": "1.7.21",
+  "notas": "Board view con lineas de conexion y visor en pestana",
   "fecha": "2026-12-07",
   "critica": false,
   "zip_url": "https://raw.githubusercontent.com/systechsolucionez-ui/systech-web/main/updates/sistema-tecnico/actualizacion.zip",
-  "sha256": "82051ed57640052af107a3ec4a92adc50da72812cd59bb6eaf571aa7884b98a5",
-  "firma": "FAwLHK17SiGaOlTeyvmcOZP9S2BMKRA5o-PJEKogQ_94KJgDlEn5y1Z9HjqE_URSfgqJvp3NgGpumuVpn-AwAw",
-  "firma2": "5kYuePTrJ4ApHhn22gmxLoYtT3hOW60KsrCWogX6_qLkoH0CZBpkDUmqp0XtWMAzR2c8pGjlxPp-RiPO3B3sBw"
+  "sha256": "06c6061dda9fff3462a5f95266c4c63f18cf5b38a543e5e4de75b5b916861eb5",
+  "firma": "M7FKJ3f7AD8fLcmQ-ogppVw9kT8EHz_QNa_esWdrNribI89HfESsy-QkWd7RnzAsm_o6DUrR-er42Yl1bzuGCg",
+  "firma2": "4Jyfwj21G9xqCvEJHT_xh4ti8ZO1HoUoUDFFfWNmxM_1co5IkAmrb4EpY17nvwx96TSZvLAL7fGcSc9y2PKSDg"
 }
