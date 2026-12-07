@@ -1,10 +1,10 @@
 {
-  "version": "1.7.19",
-  "notas": "Puntero del board view: flecha, manito y cartel con componente, pin y linea",
-  "fecha": "2026-12-05",
+  "version": "1.7.20",
+  "notas": "Placa demo para practicar con el board view y opcion de sumar computadoras extra",
+  "fecha": "2026-12-07",
   "critica": false,
   "zip_url": "https://raw.githubusercontent.com/systechsolucionez-ui/systech-web/main/updates/sistema-tecnico/actualizacion.zip",
-  "sha256": "c23cfb06ee0189fa399e3063e4d6ef4bf8c9920fad92b2a1ec706ee17c607cf6",
-  "firma": "oxMfyuahN-3MGpP9_r9WS-heqkBt3ei-Eo5S1khNO1WcXcRm8EURo_NNxqFGEk2P95QMH2OubSZuuiBQxLseAA",
-  "firma2": "Hm_GvprOXxRJDqlbb6dD_znWGyZd3g6WjlSqXaT68zjMaHeaXYY1gun_5FHJDXI3EbbxWwJSk18FMdz69a1LAg"
+  "sha256": "82051ed57640052af107a3ec4a92adc50da72812cd59bb6eaf571aa7884b98a5",
+  "firma": "FAwLHK17SiGaOlTeyvmcOZP9S2BMKRA5o-PJEKogQ_94KJgDlEn5y1Z9HjqE_URSfgqJvp3NgGpumuVpn-AwAw",
+  "firma2": "5kYuePTrJ4ApHhn22gmxLoYtT3hOW60KsrCWogX6_qLkoH0CZBpkDUmqp0XtWMAzR2c8pGjlxPp-RiPO3B3sBw"
 }
