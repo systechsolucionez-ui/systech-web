@@ -1,10 +1,10 @@
 {
-  "version": "1.7.22",
-  "notas": "Board view con lineas de conexion, visor en pestana y uso desde el celular",
-  "fecha": "2026-12-07",
+  "version": "1.7.23",
+  "notas": "Ayuda al dia: subir esquemas, board view, visor en el celular y computadora extra",
+  "fecha": "2026-12-11",
   "critica": false,
   "zip_url": "https://raw.githubusercontent.com/systechsolucionez-ui/systech-web/main/updates/sistema-tecnico/actualizacion.zip",
-  "sha256": "8f8e1f2e03517e284c6ada15b8ec3bd219d1bfee22874bc4844b6b43df59250b",
-  "firma": "8cfz4udsM4W_8oasYqO8qm0cLelRWoHQSdTGiPzej0m2NMxfNSd3xTUoTQl6nhv7VI0qo3yxWTpfj9Okv77IAg",
-  "firma2": "Gu1HKCJcJ1-Y2vUXVzpgELTEcICl5As7A7gKy89akXj4C4sl5CpQaNcwlEBQJfIQXQJi6dx28SKxfYjuR9XIBg"
+  "sha256": "257fdb8fb0df52f8b60c881212edc3332ff928add8c61392d99595b626c24708",
+  "firma": "Tn6-dD9z9ojuwSmrwbZUSxs8ZKLCjllFL4YAOET413yD39NfUYkD-MLV99qiO7Zne1bGqeXccHkokLpfXlYsCQ",
+  "firma2": "LR03HaUSiKtbvsSslzDuXPATj41al7kIsQW_RVu5frGg_B54ymg0xNFUIiKcZghSINPAkh2suXlCYl7JAvFUBA"
 }
